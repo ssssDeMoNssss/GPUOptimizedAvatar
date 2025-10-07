@@ -4,62 +4,32 @@ __pycache__/
 *.pyo
 *.pyd
 *.pyc
-*.pdb
-*.egg
-*.egg-info/
-dist/
-build/
-*.manifest
-*.spec
-
-# Virtual environment
-avatar_env/
-venv/
-env/
-ENV/
 *.env
+env/
+venv/
+*.egg-info/
 
-# Jupyter Notebook checkpoints
+# IDE
+.vscode/
+.idea/
+
+# Jupyter
 .ipynb_checkpoints/
 
-# PyTorch / GPU caches
-*.pt
-*.pth
-*.ckpt
-*.safetensors
-
-# Images, videos, audio
-MyPhotos/
+# Data, large files
 Avatar/Images/
 Avatar/Videos/
 Avatar/Audio/
-*.png
-*.jpg
-*.jpeg
-*.gif
-*.bmp
-*.tiff
+MyPhotos/
+*.ckpt
+*.safetensors
+*.pt
+*.pth
 *.mp4
 *.avi
 *.mov
-*.wav
-*.mp3
-*.flac
+*.zip
 
-# Logs
-*.log
-
-# OS generated
+# OS
 .DS_Store
 Thumbs.db
-desktop.ini
-
-# Temporary files
-*.tmp
-*.swp
-*.bak
-*.old
-*.orig
-
-# Config backups
-config.json.bak
