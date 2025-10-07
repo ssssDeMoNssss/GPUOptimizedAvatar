@@ -1,0 +1,13 @@
+{
+  "original_photo": "C:\\AvatarProject\\MyPhotos\\WowBohPhotocb44f899-1934-435f-b13c-80070844939e.png",
+  "face_index": 0,
+  "confidence": 0.7842316031455994,
+  "quality_score": 0.5164041548738231,
+  "bbox": [
+    350,
+    216,
+    568,
+    568
+  ],
+  "processed_date": "2025-09-10T09:07:07.282387"
+}

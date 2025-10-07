@@ -1,0 +1,13 @@
+{
+  "original_photo": "C:\\AvatarProject\\MyPhotos\\IMG_4586.JPEG",
+  "face_index": 0,
+  "confidence": 0.9588413834571838,
+  "quality_score": 0.6354264306601362,
+  "bbox": [
+    1604,
+    636,
+    887,
+    887
+  ],
+  "processed_date": "2025-09-10T08:58:54.462640"
+}

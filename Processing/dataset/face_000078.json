@@ -1,0 +1,13 @@
+{
+  "original_photo": "C:\\AvatarProject\\MyPhotos\\Applaydu_Screenshot8(1).jpg",
+  "face_index": 0,
+  "confidence": 0.8922517895698547,
+  "quality_score": 0.5524938407084358,
+  "bbox": [
+    1226,
+    973,
+    951,
+    951
+  ],
+  "processed_date": "2025-09-10T08:41:18.732347"
+}

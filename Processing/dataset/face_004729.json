@@ -1,0 +1,13 @@
+{
+  "original_photo": "C:\\AvatarProject\\MyPhotos\\IMG_2977.HEIC",
+  "face_index": 0,
+  "confidence": 0.8219963908195496,
+  "quality_score": 0.5176767910536904,
+  "bbox": [
+    1111,
+    1699,
+    652,
+    652
+  ],
+  "processed_date": "2025-09-10T08:54:42.159890"
+}

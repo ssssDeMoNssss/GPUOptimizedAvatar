@@ -1,0 +1,13 @@
+{
+  "original_photo": "C:\\AvatarProject\\MyPhotos\\лого.jpg",
+  "face_index": 0,
+  "confidence": 0.6737598180770874,
+  "quality_score": 0.5382138290161543,
+  "bbox": [
+    3592,
+    1572,
+    1025,
+    1025
+  ],
+  "processed_date": "2025-09-10T09:07:08.575114"
+}

@@ -1,0 +1,31 @@
+{
+    "project_name": "InteractiveAvatar",
+    "version": "1.0.0",
+    "paths": {
+        "input_photos": "MyPhotos",
+        "processing_output": "Processing",
+        "models": "Models",
+        "avatar_output": "Avatar",
+        "voice_samples": "Voice/Samples",
+        "logs": "Logs"
+    },
+    "gpu_settings": {
+        "primary_device": "cuda:0",
+        "secondary_device": "cuda:1",
+        "use_mixed_precision": true,
+        "max_batch_size": 4
+    },
+    "processing_settings": {
+        "face_detection_confidence": 0.8,
+        "face_similarity_threshold": 0.6,
+        "image_resolution": 512,
+        "enhancement_enabled": true
+    },
+    "lora_settings": {
+        "network_rank": 32,
+        "network_alpha": 32,
+        "learning_rate": 0.0001,
+        "max_train_steps": 1500,
+        "save_every_n_epochs": 50
+    }
+}
